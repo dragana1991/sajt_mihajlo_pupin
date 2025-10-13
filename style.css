@@ -1,65 +1,124 @@
-
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-color: #f8f8f8;
-    color: #222;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f8f8f8;
+  color: #222;
 }
 
-header, footer {
-    background-color: #004080;
-    color: #fff;
-    padding: 20px;
-    text-align: center;
+header,
+footer {
+  background-color: #004080;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
 }
 
 .container {
-    display: flex;
-    min-height: 80vh;
+  display: flex;
+  min-height: 80vh;
 }
 
 nav {
-    width: 20%;
-    background-color: #e0e0e0;
-    padding: 15px;
+  width: 20%;
+  background-color: #e0e0e0;
+  padding: 15px;
 }
 
 nav ul {
-    list-style: none;
-    padding: 0;
+  list-style: none;
+  padding: 0;
 }
 
 nav ul li {
-    margin-bottom: 10px;
+  margin-bottom: 10px;
 }
 
 nav ul li a {
-    text-decoration: none;
-    color: #004080;
+  text-decoration: none;
+  color: #004080;
 }
 
 main {
-    width: 80%;
-    padding: 20px;
-    background-color: #fff;
+  width: 80%;
+  padding: 20px;
+  background-color: #fff;
 }
 
 section {
-    margin-bottom: 20px;
+  margin-bottom: 20px;
 }
 
 table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 20px;
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
 }
 
-table, th, td {
-    border: 1px solid #999;
+table,
+th,
+td {
+  border: 1px solid #999;
 }
 
-th, td {
+th,
+td {
+  padding: 10px;
+  text-align: left;
+}
+.nav-toggle {
+  display: none;
+}
+
+.nav-toggle-label {
+  display: none;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #fff;
+  padding: 10px;
+}
+
+.main-nav {
+  margin-top: 10px;
+}
+
+.nav-menu {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+  flex-wrap: wrap;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  color: #004080;
+  font-weight: bold;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.nav-menu a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* Mobilna verzija */
+@media (max-width: 768px) {
+  .nav-toggle-label {
+    display: block;
+  }
+
+  .nav-menu {
+    display: none;
+    flex-direction: column;
+    background-color: #004080;
     padding: 10px;
-    text-align: left;
+    border-radius: 8px;
+  }
+
+  .nav-toggle:checked + .nav-toggle-label + .main-nav .nav-menu {
+    display: flex;
+  }
 }

@@ -17,6 +17,9 @@ footer {
 .container {
   display: flex;
   min-height: 80vh;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
 }
 
 nav {
@@ -120,5 +123,44 @@ td {
 
   .nav-toggle:checked + .nav-toggle-label + .main-nav .nav-menu {
     display: flex;
+  }
+}
+section img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* Tekstualni sadržaj */
+article {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Naslovi */
+article p strong {
+  font-size: 1.3rem;
+  color: #004080;
+}
+
+/* Responzivnost */
+@media (max-width: 768px) {
+  .container {
+    padding: 10px;
+  }
+
+  article {
+    font-size: 1rem;
+    padding: 15px;
+  }
+
+  article p strong {
+    font-size: 1.2rem;
   }
 }

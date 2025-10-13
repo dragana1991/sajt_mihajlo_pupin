@@ -85,13 +85,15 @@ td {
   margin-top: 10px;
 }
 
-.nav-menu {
-  list-style: none;
-  display: flex;
-  gap: 20px;
-  padding: 0;
-  margin: 0;
-  flex-wrap: wrap;
+.nav-menu li {
+  width: 100%;
+  text-align: center;
+}
+
+.nav-menu li a {
+  display: block;
+  width: 100%;
+  padding: 12px;
 }
 
 .nav-menu a {

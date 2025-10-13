@@ -52,6 +52,13 @@ section {
   margin-bottom: 20px;
 }
 
+section img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
 table {
   width: 100%;
   border-collapse: collapse;
@@ -69,6 +76,8 @@ td {
   padding: 10px;
   text-align: left;
 }
+
+/* Navigacija */
 .nav-toggle {
   display: none;
 }
@@ -85,18 +94,21 @@ td {
   margin-top: 10px;
 }
 
+.nav-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
 .nav-menu li {
   width: 100%;
   text-align: center;
 }
 
-.nav-menu li a {
+.nav-menu li a,
+.nav-menu a {
   display: block;
   width: 100%;
-  padding: 12px;
-}
-
-.nav-menu a {
   text-decoration: none;
   color: #004080;
   font-weight: bold;
@@ -109,7 +121,23 @@ td {
   background-color: rgba(255, 255, 255, 0.2);
 }
 
-/* Mobilna verzija */
+/* Tekstualni sadržaj */
+article {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  line-height: 1.6;
+  font-size: 1.1rem;
+  color: #333;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+article p strong {
+  font-size: 1.3rem;
+  color: #004080;
+}
+
+/* Responzivnost */
 @media (max-width: 768px) {
   .nav-toggle-label {
     display: block;
@@ -126,35 +154,15 @@ td {
   .nav-toggle:checked + .nav-toggle-label + .main-nav .nav-menu {
     display: flex;
   }
-}
-section img {
-  width: 100%;
-  height: auto;
-  border-radius: 8px;
-  margin-bottom: 20px;
-}
 
-/* Tekstualni sadržaj */
-article {
-  background-color: #f9f9f9;
-  padding: 20px;
-  border-radius: 8px;
-  line-height: 1.6;
-  font-size: 1.1rem;
-  color: #333;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-}
-
-/* Naslovi */
-article p strong {
-  font-size: 1.3rem;
-  color: #004080;
-}
-
-/* Responzivnost */
-@media (max-width: 768px) {
   .container {
     padding: 10px;
+    flex-direction: column;
+  }
+
+  main,
+  nav {
+    width: 100%;
   }
 
   article {

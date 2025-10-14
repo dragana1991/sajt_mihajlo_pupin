@@ -126,13 +126,17 @@ table {
   table {
     width: 100%;
     max-width: 100%;
-    table-layout: auto;
+    table-layout: fixed;
     word-break: break-word;
   }
 
   width: 100%;
   border-collapse: collapse;
   margin-top: 20px;
+}
+th:nth-child(2),
+td:nth-child(2) {
+  width: 25%;
 }
 
 table,
@@ -198,5 +202,6 @@ td {
   th,
   td {
     padding: 8px;
+    word-break: break-word;
   }
 }

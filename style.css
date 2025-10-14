@@ -87,6 +87,14 @@ main {
   background-color: #fff;
   padding: 20px;
   border-radius: 8px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  max-width: 100%;
+  table-layout: auto;
+  word-break: break-word;
 }
 
 /* Sekcija sa slikom */
@@ -115,6 +123,13 @@ article p strong {
 
 /* Tabela */
 table {
+  table {
+    width: 100%;
+    max-width: 100%;
+    table-layout: auto;
+    word-break: break-word;
+  }
+
   width: 100%;
   border-collapse: collapse;
   margin-top: 20px;
@@ -173,5 +188,15 @@ td {
 
   article p strong {
     font-size: 1.2rem;
+  }
+}
+@media (max-width: 768px) {
+  table {
+    font-size: 0.9rem;
+  }
+
+  th,
+  td {
+    padding: 8px;
   }
 }
